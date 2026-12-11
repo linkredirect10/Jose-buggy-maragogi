@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07131b">
+<title>José Buggy Maragogi</title>
+<style>
+:root{color-scheme:dark;--green:#b7ff32;--blue:#12b8e8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f5fbff;background:radial-gradient(circle at 50% 0,#123b4a 0,#07131b 55%);display:grid;place-items:center;padding:24px}
+main{width:min(100%,430px);text-align:center}.mark{width:104px;height:104px;border:2px solid var(--green);border-radius:28px;margin:0 auto 20px;display:grid;place-items:center;background:linear-gradient(145deg,#163e36,#07131b);box-shadow:0 0 32px #b7ff3230;font-size:48px}
+h1{font-size:clamp(28px,7vw,38px);line-height:1.05;margin:0;color:var(--green);letter-spacing:.3px}p{color:#b8cbd3;margin:12px 0 28px}
+.links{display:grid;gap:13px}.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:16px;padding:15px 18px;text-decoration:none;font-weight:750;color:#06131a;background:var(--green);box-shadow:0 8px 24px #0005;transition:transform .15s}.btn:active{transform:scale(.98)}.btn.secondary{background:#102b38;color:#f4fbff;border:1px solid #285366}.btn .ico{font-size:20px}
+footer{margin-top:28px;font-size:12px;color:#75909b}
+</style>
+</head>
+<body>
+<main>
+<div class="mark" aria-hidden="true">🏝️</div>
+<h1>José Buggy<br>Maragogi</h1>
+<p>Viva Maragogi com aventura e liberdade!</p>
+<nav class="links" aria-label="Contato e redes sociais">
+<a class="btn" href="https://wa.me/5582988693125" target="_blank" rel="noopener"><span class="ico">💬</span> Falar pelo WhatsApp</a>
+<a class="btn secondary" href="https://www.instagram.com/barra.fly?jplx=ZjlrZnVoeGp1ZDU1" target="_blank" rel="noopener"><span class="ico">📸</span> Instagram</a>
+<button class="btn secondary" id="pix" type="button"><span class="ico">💠</span> Copiar chave Pix</button>
+</nav>
+<footer>Maragogi • Alagoas</footer>
+</main>
+<script>
+document.getElementById('pix').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('11787462404');const b=document.getElementById('pix');b.textContent='✓ Chave Pix copiada!';setTimeout(()=>b.innerHTML='<span class="ico">💠</span> Copiar chave Pix',2200)}catch(e){alert('Chave Pix: 11787462404')}});
+</script>
+</body>
+</html>
